@@ -1,0 +1,39 @@
+﻿id,nombre,min,max,default,paso,unidad,grupo,MIDI
+gain,Gain,0,1,.68,.001,,Amp,Host MIDI learn (sin CC fijo)
+bass,Bass,0,1,.45,.001,,Amp,Host MIDI learn (sin CC fijo)
+mid,Middle,0,1,.67,.001,,Amp,Host MIDI learn (sin CC fijo)
+treble,Treble,0,1,.61,.001,,Amp,Host MIDI learn (sin CC fijo)
+presence,Presence,0,1,.56,.001,,Amp,Host MIDI learn (sin CC fijo)
+master,Master,0,1,.70,.001,,Amp,Host MIDI learn (sin CC fijo)
+variac,Variac,75,120,92,.1, V,Amp,Host MIDI learn (sin CC fijo)
+brightness,Brightness,0,1,.65,.001,,Guitar,Host MIDI learn (sin CC fijo)
+decay,String decay,.3,8,3.5,.01, s,Guitar,Host MIDI learn (sin CC fijo)
+inharm,Stiffness,0,1,.12,.001,,Guitar,Host MIDI learn (sin CC fijo)
+bendRange,Bend range,2,24,12,1, st,Guitar,Host MIDI learn; pitch wheel usa rango
+vibDepth,Vibrato depth,0,2,.55,.01, st,Guitar,Host MIDI learn; CC1 modula
+vibRate,Vibrato rate,2,9,5.5,.01, Hz,Guitar,Host MIDI learn; CC1 modula
+slideMs,Slide time,15,300,85,1, ms,Guitar,Host MIDI learn (sin CC fijo)
+diveDepth,Dive depth,1,24,12,1, st,Guitar,Host MIDI learn (sin CC fijo)
+diveMs,Dive time,50,1000,280,1, ms,Guitar,Host MIDI learn (sin CC fijo)
+diveCurve,Dive curve,.3,3,1.6,.01,,Guitar,Host MIDI learn (sin CC fijo)
+trillRate,Trill rate,3,16,9,.1, Hz,Guitar,Host MIDI learn (sin CC fijo)
+trillInterval,Trill interval,1,4,2,1, st,Guitar,Host MIDI learn (sin CC fijo)
+gate,Gate threshold,-90,-30,-75,.1, dB,FX,Host MIDI learn (sin CC fijo)
+room,Room IR mix,0,1,.12,.001,,FX,Host MIDI learn (sin CC fijo)
+phaser,Phaser mix,0,1,.12,.001,,FX,Host MIDI learn (sin CC fijo)
+phaseRate,Phaser rate,.05,3,.35,.01, Hz,FX,Host MIDI learn (sin CC fijo)
+flanger,Flanger mix,0,1,0,.001,,FX,Host MIDI learn (sin CC fijo)
+flangeRate,Flanger rate,.05,3,.24,.01, Hz,FX,Host MIDI learn (sin CC fijo)
+delay,Delay mix,0,.7,.15,.001,,FX,Host MIDI learn (sin CC fijo)
+delayMs,Delay time,20,450,115,1, ms,FX,Host MIDI learn (sin CC fijo)
+feedback,Delay feedback,0,.75,.22,.001,,FX,Host MIDI learn (sin CC fijo)
+reverb,Reverb mix,0,.7,.12,.001,,FX,Host MIDI learn (sin CC fijo)
+output,Output,-24,6,-7,.1, dB,FX,Host MIDI learn (sin CC fijo)
+eq0,110 Hz,-12,12,0,.1, dB,EQ,Host MIDI learn (sin CC fijo)
+eq1,350 Hz,-12,12,0,.1, dB,EQ,Host MIDI learn (sin CC fijo)
+eq2,900 Hz,-12,12,1,.1, dB,EQ,Host MIDI learn (sin CC fijo)
+eq3,2.6 kHz,-12,12,1,.1, dB,EQ,Host MIDI learn (sin CC fijo)
+eq4,6 kHz,-12,12,-1,.1, dB,EQ,Host MIDI learn (sin CC fijo)
+pickup,Pickup,0,2,0,1,choice,Guitar,Host MIDI learn
+technique,Technique,0,9,0,1,choice,Guitar,"KS MIDI 24-33 por canal (override, no escribe APVTS)"
+legato,Mono legato,0,1,0,1,bool,Guitar,Host MIDI learn

@@ -1,0 +1,5 @@
+44100 Hz | 8 voices | peak 0.461534 | RMS 0.192046 | core ms/audio second 49.0662 | allocations 0
+48000 Hz | 8 voices | peak 0.464122 | RMS 0.189767 | core ms/audio second 53.504 | allocations 0
+88200 Hz | 8 voices | peak 0.448148 | RMS 0.175278 | core ms/audio second 99.8279 | allocations 0
+96000 Hz | 8 voices | peak 0.463555 | RMS 0.176406 | core ms/audio second 110.141 | allocations 0
+PASS core tests (not JUCE, no actual oversampling filters or convolution)
