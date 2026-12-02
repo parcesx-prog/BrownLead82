@@ -1,0 +1,9 @@
+BROWN LEAD 82 - Compilacion Windows x64
+
+1. Instala Visual Studio 2022 Community con Desarrollo para el escritorio con C++, CMake y Git.
+2. Extrae todo el ZIP.
+3. Ejecuta COMPILAR_VST3_WINDOWS.bat. Se necesita internet para descargar JUCE 8.0.6, o una copia local completa en JUCE/.
+4. Si termina correctamente, copia el paquete completo Plugin/Brown Lead 82.vst3 a C:\Program Files\Common Files\VST3\.
+5. FL Studio: Options > Manage plugins > Find installed plugins.
+
+El script no ha sido ejecutado en Windows. No incluye binarios. No genera VST2 .dll.
